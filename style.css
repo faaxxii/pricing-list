@@ -1,0 +1,82 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #00042b;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+}
+
+.pricing-table {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;     
+    padding: 40px;
+}
+
+.pricing-table div {
+    width: 300px;
+    height: 420px;
+    border: 2px solid #2c2c44;
+    background-color: #1A1A2E;
+    padding: 20px;
+    border-radius: 12px;
+    align-items: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.pricing-table div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+.pricing-table button:hover {
+    background-color: #70ad67;
+}
+
+.pricing-table button {
+    background-color: #4CAF50;
+    color: rgb(249, 249, 249);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+@media (max-width: 1000px) {
+    .pricing-table {
+        grid-template-columns: 300px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body, h1, h2, h3, p, li, a, label {
+    opacity: 0; 
+    animation: fadeIn 1s forwards;
+    animation-delay: 0.5s; 
+}
+
+h1 { animation-delay: 0.2s; }
+h2 { animation-delay: 0.4s; }
+h3 { animation-delay: 0.6s; }
+p  { animation-delay: 0.8s; }
+a  { animation-delay: 1s; }
